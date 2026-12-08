@@ -38,9 +38,10 @@
     .section { padding:38px 0 20px; }
     .section-title { text-align:center; margin:0 0 25px; font:700 24px var(--serif); }
     .section-title span { color:var(--orange); }
-    .projects { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px; }
+    .projects { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+    .project:last-child { grid-column:2; }
     .project { min-width:0; background:linear-gradient(145deg,#232322,#1d1d1c); padding:11px; border-radius:8px; box-shadow:0 8px 18px #090d1255; text-align:center; }
-    .project-art { height:130px; border-radius:5px; overflow:hidden; display:grid; place-items:center; position:relative; background:linear-gradient(135deg,#28202f,#111116); }
+    .project-art { height:155px; border-radius:5px; overflow:hidden; display:grid; place-items:center; position:relative; background:linear-gradient(135deg,#28202f,#111116); }
     .project:nth-child(2) .project-art { background:linear-gradient(135deg,#302a20,#171713); }
     .project:nth-child(3) .project-art { background:linear-gradient(135deg,#26302e,#111714); }
     .project:nth-child(4) .project-art { background:linear-gradient(135deg,#30231e,#171412); }
@@ -73,7 +74,7 @@
     footer { padding:18px 0 24px; border-top:1px solid #ffffff10; color:#b7babe; font-size:9px; }
     .footer-inner { display:flex; justify-content:space-between; align-items:center; gap:16px; }
     .footer-mark { color:var(--orange); font:italic bold 25px var(--serif); }
-    @media(max-width:880px) { .projects { grid-template-columns:repeat(2,minmax(0,1fr)); } .project p { min-height:35px; } }
+    @media(max-width:880px) { .projects { grid-template-columns:repeat(2,minmax(0,1fr)); } .project:last-child { grid-column:auto; } .project p { min-height:35px; } }
     @media(max-width:620px) {
       .container { width:min(100% - 34px,500px); }
       header,.nav { height:62px; }.nav-links { gap:13px; font-size:10px; }.nav-cta { display:none; }
@@ -82,7 +83,7 @@
       .hero-copy { padding:0; }.hero-copy p { max-width:420px; margin:15px 0; }
       .portrait-zone { height:260px; margin-top:12px; }.portrait-ring { width:min(235px,65%); }.portrait-zone:before { width:min(260px,73%); }
       .section { padding-top:30px; }.section-title { font-size:22px; margin-bottom:20px; }
-      .projects { gap:11px; }.project { padding:8px; }.project-art { height:105px; }.project h3 { font-size:14px; }.project p { font-size:9px; }
+      .projects { gap:11px; }.project:last-child { grid-column:auto; }.project { padding:8px; }.project-art { height:105px; }.project h3 { font-size:14px; }.project p { font-size:9px; }
       .skills { grid-template-columns:1fr 1fr; gap:10px; }.skill { min-height:120px; }
       .about { padding:40px 0 22px; }.contact-section { padding-bottom:38px; }
     }
@@ -112,3 +113,4 @@
   <footer><div class="container footer-inner"><span class="footer-mark">RP</span><span>Renz Peralta · Portfolio</span><span>Built with curiosity and code.</span></div></footer>
 </body>
 </html>
+
